@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu do Nosso Amor 💖</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Poppins', Arial, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      background: linear-gradient(180deg, #ffd6e8 0%, #ffc0da 100%);
+      display: flex;
+      justify-content: center;
+    }
+
+    .app {
+      width: 100%;
+      max-width: 420px;
+      padding: 25px 18px 40px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #d14b8f;
+      margin-bottom: 6px;
+      font-size: 28px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #a84b75;
+      margin-bottom: 30px;
+      font-size: 14px;
+    }
+
+    .cards {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    a.card {
+      display: block;
+      width: 100%;
+      text-decoration: none;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 26px 20px;
+      text-align: center;
+      box-shadow: 0 12px 30px rgba(209, 75, 143, 0.25);
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px) scale(1.02);
+      box-shadow: 0 18px 40px rgba(209, 75, 143, 0.35);
+    }
+
+    .icon {
+      width: 78px;
+      height: 78px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #ffe3ef, #ffc1dc);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 12px;
+      font-size: 34px;
+      box-shadow: inset 0 0 0 6px #fff;
+    }
+
+    .card h2 {
+      color: #d14b8f;
+      margin: 10px 0 6px;
+      font-size: 20px;
+    }
+
+    .card p {
+      color: #7a4a63;
+      font-size: 14px;
+      margin: 0;
+    }
+
+    .heart {
+      color: #d14b8f;
+      font-size: 22px;
+      margin-top: 12px;
+    }
+
+    .heart-fall {
+      position: fixed;
+      top: -20px;
+      font-size: 18px;
+      color: #ff5fa2;
+      animation: fall linear forwards;
+      z-index: 9999;
+      pointer-events: none;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(110vh);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="app">
+    <h1>Menu do Nosso Amor</h1>
+    <div class="subtitle">♡ juntos para sempre ♡</div>
+
+    <div class="cards">
+
+      <a href="memorias.html" class="card">
+        <div class="icon">📷</div>
+        <h2>Nossas Memórias</h2>
+        <p>momentos preciosos com você ❤️</p>
+        <div class="heart">♡</div>
+      </a>
+
+      <a href="jogo.html" class="card">
+        <div class="icon">🧩</div>
+        <h2>Jogo da Memória</h2>
+        <p>combine as peças 💖</p>
+        <div class="heart">♡</div>
+      </a>
+
+      <a href="notas.html" class="card">
+        <div class="icon">💌</div>
+        <h2>Notas de Amor</h2>
+        <p>mensagem carinhosa para o amor da minha vida 💓</p>
+        <div class="heart">♡</div>
+      </a>
+
+    </div>
+  </div>
+
+<script>
+  function createHeart() {
+    const heart = document.createElement('div');
+    heart.classList.add('heart-fall');
+    heart.innerText = '❤';
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.animationDuration = (3 + Math.random() * 3) + 's';
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+      heart.remove();
+    }, 6000);
+  }
+
+  setInterval(createHeart, 400);
+</script>
+
+</body>
+</html>

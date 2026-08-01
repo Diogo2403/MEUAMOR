@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notas de Amor 💌</title>
+  <style>
+    * { box-sizing: border-box; font-family: 'Poppins', Arial, sans-serif; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(180deg, #ffd6e8, #ffc0da);
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+      padding: 20px 16px 40px;
+    }
+
+    .back {
+      text-decoration: none;
+      color: #d14b8f;
+      font-size: 14px;
+      display: inline-block;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #d14b8f;
+      margin-bottom: 6px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #a84b75;
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+
+    .note {
+      background: #fff;
+      border-radius: 22px;
+      padding: 20px 18px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 25px rgba(209,75,143,.25);
+    }
+
+    .note h2 {
+      color: #d14b8f;
+      font-size: 18px;
+      margin: 0 0 8px;
+    }
+
+    .note p {
+      color: #7a4a63;
+      font-size: 14px;
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    .heart {
+      text-align: center;
+      font-size: 18px;
+      color: #d14b8f;
+      margin-top: 6px;
+    }
+
+  </style>
+</head>
+  <script src="script.js"></script>
+
+  <!-- Música de fundo -->
+  <audio id="bgMusic" loop>
+    <source src="Fotos e videos/Clipto AI video downloader_Shawn Mendes - Never Be Alone (online-audio-converter.com).mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    const music = document.getElementById('bgMusic');
+    music.volume = 0.4;
+
+    function startMusic() {
+      if (music.paused) {
+        music.play();
+      }
+      document.removeEventListener('click', startMusic);
+      document.removeEventListener('touchstart', startMusic);
+    }
+
+    document.addEventListener('click', startMusic);
+    document.addEventListener('touchstart', startMusic);
+  </script>
+<body>
+
+<div class="container">
+  <a class="back" href="index.html">← Voltar</a>
+
+  <h1>Notas de Amor 💖</h1>
+  <div class="subtitle">mensagens feitas com carinho pra você</div>
+
+  <div class="note">
+    <h2>💌 Para o amor da minha vida</h2>
+    <p>
+      AMOR, ANTES DE LER ESSA CARTA, DE UM CLIQUE NA TELA PARA MUSICA COMEÇAR!<br></br>Amor, eu fiz tudo isso pensando em você, em cada sorriso seu, em cada momento que a gente viveu e em todos aqueles que ainda vamos viver juntos. Cada detalhe desse site foi feito com carinho, com calma e com muito amor, porque você merece tudo que é bonito, sincero e verdadeiro. Cada página aqui tem um pedacinho do meu coração, um pedaço do que eu sinto por você.
+
+Você é a pessoa que mudou completamente os meus dias. Antes de você, tudo era meio sem cor, meio confuso… e então você chegou e trouxe paz onde antes tinha bagunça, trouxe luz onde tudo parecia escuro, trouxe sentido para coisas que eu nem sabia que estavam faltando. Estar com você me faz querer ser melhor, me faz acreditar mais, me faz sorrir até nos dias difíceis.
+
+Eu amo o seu sorriso, amo o jeito que você fala, amo suas manias, seus detalhes, seus jeitos únicos. Eu amo você por inteiro, sem exceções. Não existe uma parte sua que eu mudaria, porque tudo em você é especial pra mim.
+
+Quero que você saiba que eu escolho você todos os dias. Não é só nos momentos bons, é nos dias difíceis, nos dias cansativos, nos dias em que tudo parece dar errado. Eu escolho você sem dúvida nenhuma. E enquanto eu estiver aqui, você nunca vai estar sozinha. Eu prometo caminhar ao seu lado, segurar sua mão e te apoiar em tudo que precisar.
+
+Esse site é só uma pequena forma de demonstrar tudo isso, porque o que eu sinto por você é muito maior do que qualquer página, muito maior do que qualquer palavra escrita aqui. O que eu sinto é real, é intenso, é verdadeiro e é pra sempre.
+
+Eu te amo de um jeito que não cabe em frases, não cabe em textos e não cabe em explicações. EU TE AMOOOOOOO MUITO MNH PRINCESA, e sempre vou amar. 🤍
+    </p>
+    <div class="heart">♡</div>
+  </div>
+</div>
+
+</body>
+</html>
